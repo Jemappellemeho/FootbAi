@@ -1,0 +1,48 @@
+# --- Daten und Videos (nie ins Repo, siehe docs/datenplan.md) ---
+# data/ bleibt als leerer Ordner erhalten (data/.gitkeep), der Inhalt wird ignoriert.
+data/*
+!data/.gitkeep
+videos/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.part
+*.ytdl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Umgebungen und Geheimnisse ---
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Modellgewichte und Trainingslaeufe (gross, reproduzierbar) ---
+*.pt
+*.pth
+*.onnx
+runs/
+wandb/
+
+# --- Editor / Betriebssystem ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+# Quell-Videos fuer den Datensatz (siehe docs/datenplan.md).
+# Ein Link pro Zeile. Zeilen mit # werden von yt-dlp ignoriert.
+# Tipp: hinter jedem Link als Kommentarzeile Kanal, Spielversion (FC 27/26/25) und Typ notieren
+# (full match / goals compilation / saves compilation / defending), damit der Split nach Quelle moeglich ist.
+#
+# Download:
+#   yt-dlp -a videos.txt -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 -o "data/raw/%(id)s.%(ext)s"
